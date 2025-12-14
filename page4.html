@@ -1,0 +1,66 @@
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gallery</title>
+
+<style>
+body{
+    background: #000;
+}
+
+
+.fade-up{
+    opacity: 0;
+    transform: translateY(40px);
+    animation: fadeUp 0.8s ease-out forwards;
+}
+
+@keyframes fadeUp{
+    to{
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+.title{
+    text-align: center;
+    color: aliceblue;
+    margin-top: 40px;
+}
+
+
+#img{
+    margin-top: 40px;
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+
+#img img{
+    width: 130px;
+    height: 200px;
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgb(2,214,204),
+                0 0 35px rgb(2,214,204);
+    animation-delay: 0.2s;
+}
+</style>
+</head>
+
+<body>
+
+<h1 class="title fade-up">Photo Gallery</h1>
+
+<div id="img">
+    <img class="fade-up" src="image (13).jpg">
+    <img class="fade-up" src="Lucas Gabriel -Via KLICKPIN CF.jpg">
+    <img class="fade-up" src="oqIOrZb.jpeg">
+    <img class="fade-up" src="raiden-shogun-neon-3840x2160-20921.jpg">
+</div>
+  <h1 style="text-align: center;"><a href="assignment.html" >GO to 1st page</a></h1>
+</body>
+</html>
